@@ -172,7 +172,7 @@ Emprendimiento de maquillaje de Posadas, Misiones.
 <h3>Método de pago</h3>
 
 <p>
-✔ Transferencia / Mercado Pago para toda Argentina.
+✔ Transferencia / Mercado Pago para toda Argentina. 
 </p>
 
 <p>
